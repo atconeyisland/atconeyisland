@@ -3,12 +3,37 @@
   <desc id="desc">Computer Science student focused on AI systems and backend engineering</desc>
   <rect width="1600" height="180" rx="16" fill="#F8FAFC"/>
   <rect x="0" y="0" width="12" height="180" fill="#64748B"/>
-  <g fill="#64748B" opacity="0.7">
-    <rect x="1456" y="38" width="14" height="14"/><rect x="1474" y="38" width="14" height="14"/>
-    <rect x="1440" y="56" width="14" height="14"/><rect x="1458" y="56" width="14" height="14"/><rect x="1494" y="56" width="14" height="14"/>
-    <rect x="1458" y="74" width="14" height="14"/><rect x="1476" y="74" width="14" height="14"/><rect x="1494" y="74" width="14" height="14"/>
+  <g font-family="monospace" font-size="15" font-weight="700" letter-spacing="2" fill="#64748B" text-anchor="middle">
+    <text x="1380" y="34">SURVIVAL MODE</text>
+  </g>
+  <g fill="#64748B">
+    <path d="M1262 50h6v-6h12v6h6v12h-6v6h-6v6h-6v-6h-6v-6h-6V50h6zm34 0h6v-6h12v6h6v12h-6v6h-6v6h-6v-6h-6v-6h-6V50h6zm34 0h6v-6h12v6h6v12h-6v6h-6v6h-6v-6h-6v-6h-6V50h6z"/>
+  </g>
+  <g fill="none" stroke="#64748B" stroke-width="2">
+    <rect x="1280" y="91" width="42" height="42" rx="2"/><rect x="1324" y="91" width="42" height="42" rx="2"/>
+    <rect x="1368" y="91" width="42" height="42" rx="2"/><rect x="1412" y="91" width="42" height="42" rx="2"/>
+    <rect x="1456" y="91" width="42" height="42" rx="2"/>
+  </g>
+  <g fill="#64748B">
+    <path d="M1290 99h6v6h6v-6h6v6h-6v6h-6v6h-6v6h-6v-6h6v-6h6v-6h-6zm46 0h24v24h-24z"/>
+    <path d="M1380 103h6v6h6v-6h6v6h-6v6h-6v6h-6v-6h-6v-6h6z"/>
+    <path d="M1424 99h24v24h-24zM1468 99h24v24h-24z"/>
+  </g>
+  <g fill="#94A3B8">
+    <rect x="1136" y="154" width="28" height="26"/><rect x="1164" y="142" width="28" height="38"/>
+    <rect x="1192" y="150" width="28" height="30"/><rect x="1220" y="136" width="28" height="44"/>
+    <rect x="1248" y="148" width="28" height="32"/><rect x="1276" y="158" width="28" height="22"/>
+    <rect x="1304" y="150" width="28" height="30"/><rect x="1332" y="160" width="28" height="20"/>
+    <rect x="1360" y="150" width="28" height="30"/><rect x="1388" y="158" width="28" height="22"/>
+    <rect x="1416" y="144" width="28" height="36"/><rect x="1444" y="154" width="28" height="26"/>
+    <rect x="1472" y="140" width="28" height="40"/><rect x="1500" y="150" width="28" height="30"/>
+    <rect x="1528" y="158" width="28" height="22"/>
+  </g>
+  <g fill="#475569">
+    <rect x="1220" y="136" width="28" height="8"/><rect x="1276" y="158" width="28" height="8"/>
+    <rect x="1416" y="144" width="28" height="8"/><rect x="1472" y="140" width="28" height="8"/>
+    <rect x="1164" y="142" width="28" height="8"/>
   </g>
   <text x="72" y="92" fill="#0F172A" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="64" font-weight="700" letter-spacing="-1.5">Anvi Trivedi</text>
   <text x="72" y="132" fill="#475569" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="25" font-weight="500">Computer Science  ·  AI Systems  ·  Backend Engineering</text>
-  <text x="1528" y="132" fill="#64748B" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="20" font-weight="600" text-anchor="end">GitHub Portfolio</text>
 </svg>

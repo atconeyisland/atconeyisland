@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/title-dark.svg">
-  <img src="assets/title-light.svg" alt="Anvi Trivedi — Computer Science" width="100%">
+  <img src="assets/title-light.svg" alt="Anvi Trivedi — Computer Science, with a monochrome Minecraft-inspired survival HUD and voxel landscape" width="100%">
 </picture>
 
 **Computer science student** working across AI systems, backend engineering, reinforcement learning, and practical developer tools.

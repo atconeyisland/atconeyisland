@@ -53,8 +53,8 @@ I build systems to answer practical questions: how agents can retain and verify 
 ## Collaborations
 
 <p align="center">
-  <a href="https://github.com/Mokshitavp1/promotionlens"><img src="https://img.shields.io/badge/PromotionLens-2563EB?style=for-the-badge&logo=python&logoColor=white" alt="PromotionLens"></a>
-  <a href="https://github.com/Md-Zakiur-Rahman/ATLAS"><img src="https://img.shields.io/badge/ATLAS-2563EB?style=for-the-badge&logo=python&logoColor=white" alt="ATLAS"></a>
-  <a href="https://github.com/PrachiBhowal/SAHAY"><img src="https://img.shields.io/badge/SAHAY-2563EB?style=for-the-badge&logo=javascript&logoColor=white" alt="SAHAY"></a>
-  <a href="https://github.com/root-meraj/SIH-project-2025"><img src="https://img.shields.io/badge/SIH%202025-2563EB?style=for-the-badge&logo=cplusplus&logoColor=white" alt="SIH 2025"></a>
+  <a href="https://github.com/Mokshitavp1/promotionlens"><img src="https://img.shields.io/badge/PromotionLens-64748B?style=for-the-badge&logo=python&logoColor=white" alt="PromotionLens"></a>
+  <a href="https://github.com/Md-Zakiur-Rahman/ATLAS"><img src="https://img.shields.io/badge/ATLAS-64748B?style=for-the-badge&logo=python&logoColor=white" alt="ATLAS"></a>
+  <a href="https://github.com/PrachiBhowal/SAHAY"><img src="https://img.shields.io/badge/SAHAY-64748B?style=for-the-badge&logo=javascript&logoColor=white" alt="SAHAY"></a>
+  <a href="https://github.com/root-meraj/SIH-project-2025"><img src="https://img.shields.io/badge/SIH%202025-64748B?style=for-the-badge&logo=cplusplus&logoColor=white" alt="SIH 2025"></a>
 </p>
